@@ -1,0 +1,1 @@
+De website staat online met een eigen link door middel van GitHub Pages. Tijdens het project door heb ik meerdere keren mijn code gepusht door GitHub Desktop. De laatste versie van mijn project is ook gepusht.
