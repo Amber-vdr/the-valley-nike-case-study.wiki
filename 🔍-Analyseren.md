@@ -1,0 +1,6 @@
+## ❗ Enkele achtergrondinformatie
+Eenmaal aangekomen bij The Valley kregen we meteen een rondleiding door het pand heen. Tijdens de rondleiding kregen we allerlei informatie over wat voor bedijf The Valley is en wat voor diensten The Valley aanbiedt. Zo kregen we een duidelijker beeld voor wie we precies de opdracht maken. Na de rondleiding mochten we zitten in een meeting room en hadden we kennis gemaakt met Mohamed en Noa. Tijdens de presentatie werd er meer uitleg gegeven over het bedrijf en uiteindelijk de opdracht.
+
+## ✨ Figma
+De opdracht was heel duidelijk. In Figma was er een ontwerp voor de desktop gemaakt. Dit ontwerp wilden ze responsive hebben voor de mobiel (en tablet). Het desktop ontwerp mocht alleen niet veranderd worden, tenzij dit moest om animaties te realiseren. Naast responsiveness waren er een aantal andere richtlijnen waar we ons tijdens het bouwen aan moesten houden. Dit waren enkele animaties maken op de website, een modal maken en een carousel maken. Daarnaast heeft The Valley een huisstijl waar we ons aan moesten houden. Denk hierbij aan huisstijl kleuren, logo's, buttons, lettertypes, letter-spacing en letter-height. Nadat iedereen de opdracht begreep, zijn we aan de slag gegaan met de ontwerpfase.
+
