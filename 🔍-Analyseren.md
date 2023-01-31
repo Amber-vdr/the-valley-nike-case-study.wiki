@@ -1,4 +1,4 @@
-## ❗ Enkele achtergrondinformatie
+## ❗ Enkele achtergrondinformatie ❗ 
 Eenmaal aangekomen bij The Valley kregen we meteen een rondleiding door het pand heen. Tijdens de rondleiding kregen we allerlei informatie over wat voor bedijf The Valley is en wat voor diensten The Valley aanbiedt. Zo kregen we een duidelijker beeld voor wie we precies de opdracht maken. Na de rondleiding mochten we zitten in een meeting room en hadden we kennis gemaakt met Mohamed en Noa. Tijdens de presentatie werd er meer uitleg gegeven over het bedrijf en uiteindelijk de opdracht.
 
 ## ✨ Figma
