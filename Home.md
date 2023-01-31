@@ -1,6 +1,6 @@
 Neem eens een kijkje door mijn wiki:
 
-* 📄  [Debriefing]()
+* 📄  [Debriefing](https://github.com/Amberhva/the-valley-nike-case-study/wiki/%F0%9F%93%84-Debriefing)
 * 🔍  [Analyseren]()
 * ✏️  [Ontwerpen]()
 * 🔨  [Bouwen]()
